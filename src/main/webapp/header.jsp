@@ -1,0 +1,28 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>header</title>
+<style>
+*{
+margin: 0;
+padding: 0;
+}
+
+header{
+width: 100%;
+height: 50px;
+line-height: 50px;
+background-color: pink;
+text-align: center;
+}
+</style>
+</head>
+<body>
+<header>
+<h3>(과정평가형 정보처리산업기사)자율좌석예약 프로그램ver2025-04</h3>
+</header>
+</body>
+</html>
